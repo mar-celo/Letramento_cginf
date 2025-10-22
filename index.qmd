@@ -1,0 +1,459 @@
+---
+ttitle: "_"
+format: 
+  revealjs:
+    theme: ["pp.scss"]
+    transition: fade
+    slide-number: c/t
+    incremental: true
+    logo: img/header.png
+    footer: "[Observatório de Pessoal](https://www.gov.br/servidor/pt-br/observatorio-de-pessoal-govbr)"
+    toc: true
+    toc-depth: 2
+    toc-title: "Sumário"
+    code-fold: true
+    overview: true
+    title-slide-attributes:
+      data-background-image: img/Imagem1.jpg
+      data-background-size: cover
+---
+
+## Introdução
+
+> 💡 **Objetivo:** Este guia apresenta as principais ferramentas e ambientes utilizados para extração e análise de dados do Sistema Integrado de Administração de Pessoal (SIAPE), com exemplos práticos em **R** e **Python**.
+
+![](img/apresentacao.jpg)
+
+
+
+
+------------------------------------------------------------------------
+
+### 🔍 Extrator  SIAPE
+
+> O **Extrator SIAPE** é uma ferramenta utilizada para consultar e exportar dados do sistema SIAPE de forma segura e controlada.
+
+::::: columns
+::: column
+### 🔐 Requisitos de Acesso
+
+-   Autorização no sistema (via TI ou gestão de pessoas)
+-   Acesso à rede do SERPRO (VPN/Intranet)
+-   Programa instalado com **Java**
+-   Solicitação de acesso:
+    -   Patrícia Kalvalco – DESIN
+    -   Henrique Beltrão – DIGID
+:::
+
+::: column
+### ⚙️ Principais Funcionalidades
+
+-   Consultas personalizadas de servidores
+-   Filtros por órgão, data e vínculo
+-   Exportação em diversos formatos
+-   Envio de dados ao **Portal SIAPEnet**
+:::
+:::::
+> 💬 *Dica:* inicie as extrações exibindo na tela antes de salvar em arquivo.
+
+------------------------------------------------------------------------
+
+### 📈 Como Usar o Sistema
+
+1.  Escolha o tipo de informação desejada\
+2.  Selecione os campos (ex.: nome, matrícula, cargo)\
+3.  Aplique filtros (ex.: ano, órgão, situação)\
+4.  Visualize os resultados ou exporte o arquivo
+
+------------------------------------------------------------------------
+
+### 🧭 Curva de Aprendizado
+
+> -
+
+| Nível            | Tempo Estimado | Descrição             |
+|------------------|----------------|-----------------------|
+| 🔰 Iniciante     | 1–2 dias       | Consultas básicas     |
+| 🛠️ Intermediário | 1–2 semanas    | Filtros e exportações |
+| 🚀 Avançado      | 3+ semanas     | Relatórios complexos  |
+
+------------------------------------------------------------------------
+
+
+
+## 📂 DMMS
+
+**Descrição:** Pasta central com planilhas Excel contendo descrições de tabelas, colunas e bases dos ambientes informacionais (Azure Data Lake, SAS, DW-SIAPE etc.).
+
+::: callout-note
+#### 🔐 Acesso Restrito
+
+-   Disponível via **SharePoint da CGINF**\
+-   Solicitação por e-mail à equipe CGINF
+:::
+
+------------------------------------------------------------------------
+
+### 🧭 Curva de Aprendizado — DMMS
+
+> -
+
+| Nível            | Tempo Estimado | Descrição                      |
+|------------------|----------------|--------------------------------|
+| 🔰 Iniciante     | 1 dia          | Explorar planilhas             |
+| 🛠️ Intermediário | 1 semana       | Interpretar estrutura de dados |
+| 🚀 Avançado      | 2+ semanas     | Relacionar múltiplas tabelas   |
+
+------------------------------------------------------------------------
+
+### 📘 Onde Aprender Mais
+
+-   Manual oficial do Extrator SIAPE\
+-   Portal [SIAPEnet](https://www.siapenet.gov.br)\
+-   Tutorial por video - Alan (“Extrator SIAPE”)
+
+------------------------------------------------------------------------
+
+## 📚 DW-SIAPE
+
+O **DW-SIAPE** (Data Warehouse) é o sistema de armazenamento e relatórios do SIAPE, com dados de pessoal desde janeiro de 1999.
+
+**Acesso:** [dw.siapenet.gov.br](http://dw.siapenet.gov.br)
+
+-   Login: Certificado Digital\
+-   Solicitação de acesso:
+    -   Patrícia Kalvalco – DESIN\
+    -   Henrique Beltrão – DIGID
+
+> Conhecimentos desejáveis: SQL, BI e modelagem dimensional.
+
+------------------------------------------------------------------------
+
+## ⚙️ Principais Conceitos — DW-SIAPE
+
+| Termo        | Definição                             |
+|--------------|---------------------------------------|
+| **Atributo** | Coluna categórica (ex.: Cargo, Órgão) |
+| **Métrica**  | Valor quantitativo (ex.: Rendimento)  |
+| **Filtro**   | Restrição fixa ou dinâmica            |
+| **Prompt**   | Filtro interativo do usuário          |
+
+💡 *Dica:* os objetos estão organizados em pastas alfabéticas.
+
+------------------------------------------------------------------------
+
+### 🧭 Curva de Aprendizado — DW-SIAPE
+
+> -
+
+| Nível            | Tempo Estimado |
+|------------------|----------------|
+| 🔰 Iniciante     | 1–2 dias       |
+| 🛠️ Intermediário | 1–2 semanas    |
+| 🚀 Avançado      | 3+ semanas     |
+
+
+> - Tutorial Samuel
+------------------------------------------------------------------------
+
+## 🧩 SAS 7.1
+
+O **SAS 7.1** é um ambiente analítico usado para tratamento e modelagem de dados.
+
+::::: columns
+::: column
+### 🔐 Acesso
+
+-   Solicitação via DTI\
+-   Utilização em **Máquina Virtual (VM)**\
+-   Acesso via VPN 
+:::
+
+::: column
+### ⚙️ Funcionalidades
+
+-   Manipulação de grandes volumes\
+-   Rotinas automatizadas (.sas, agendamentos)\
+-   Leitura de CSV, XLSX, bancos relacionais\
+-   Estatística e modelagem preditiva
+:::
+:::::
+
+------------------------------------------------------------------------
+
+## 📊 Painel PEP
+
+O **Painel Estatístico de Pessoal (PEP)** disponibiliza dados desde 1999 de forma interativa.
+
+🔗 [Acessar Painel PEP](https://painel.pep.planejamento.gov.br)
+
+**Recursos:** - Filtros dinâmicos e gráficos interativos\
+- Exportação de dados\
+- Visões por órgão e vínculo
+
+💡 *Dica:* explore os filtros antes de exportar.
+
+
+🔗 [Mais orientações](https://www.gov.br/servidor/pt-br/observatorio-de-pessoal-govbr/midias/midias-e-videos)
+
+
+------------------------------------------------------------------------
+
+## ☁️ Azure Data Lake
+
+Guia para acesso ao **Data Lake** no Azure via certificado SERPRO-ID.
+
+::: callout-tip
+### 🔐 Requisitos
+
+-   Certificado Digital (SouGov)\
+-   Conta Azure (`cpf@azure.serpro.com.br`)\
+-   Autenticação em duas etapas (Authenticator)
+:::
+
+**Ambientes:** - Synapse (`asa-mgi-prd`)\
+- Storage (`stomgiprd`)\
+- Purview (`ap-mgi-prd`)
+
+💡 *Dica:* documente suas atividades e pratique com exemplos reais.
+
+------------------------------------------------------------------------
+
+#### 🧠 Barramento de Dados 
+
+> Sistema de integração que permite consultas SQL diretamente ao SIAPE.
+
+> Demonstra, de forma prática e documentada, como realizar consultas ao **SIAPE via Barramento de Dados** usando **R** e **Python**.
+
+> O passo a passo inclui instalação de pacotes, configuração de conexão ODBC, execução de consultas SQL e integração entre linguagens.
+
+------------------------------------------------------------------------
+
+### ⚙️ Configuração no R
+
+```{r}
+#| eval: true
+#| echo: true
+
+
+# Instalação de pacotes
+# install.packages(c("DBI", "odbc", "dplyr", "dbplyr", "reticulate"))
+
+library(DBI)
+library(odbc)
+library(dplyr)
+library(dbplyr)
+library(reticulate)
+```
+
+------------------------------------------------------------------------
+
+#### 🔎 Verificação dos Drivers ODBC
+
+```{r}
+sort(unique(odbcListDrivers()[[1]]))
+```
+
+------------------------------------------------------------------------
+
+### 🔗 Conexão ao SIAPE via Barramento
+
+```{r}
+con <- dbConnect(odbc::odbc(), dsn = "SIAPE", timeout = 10)
+```
+
+> Verifique se o **DSN** corresponde ao nome configurado no *ODBC Data Source Administrator* do seu computador.
+
+------------------------------------------------------------------------
+
+### 📋 Listagem de Tabelas 
+
+> conexão criada
+
+`con <- dbConnect(odbc::odbc(), dsn = "SIAPE", timeout = 10)`
+
+```{r}
+dbListTables(con) |> 
+  tidyr::as_tibble() |> 
+  print(n = 1000)
+```
+
+------------------------------------------------------------------------
+
+### 🧮 Consulta com dplyr
+
+```{r }
+#| eval: false
+#| echo: true
+df_ingresso_tbl <- tbl(con, "SIAPE_SERVIDOR") %>%
+  filter(
+    IT_CO_OCOR_INGR_ORGAO %in% c('1', '100'),
+    IT_SG_REGIME_JURIDICO %in% c('EST'),
+    (is.na(IT_CO_GRUPO_CARGO_EMPREGO) | IT_CO_GRUPO_CARGO_EMPREGO != '1'),
+    IT_CO_CARGO_EMPREGO != '0',
+    IT_DA_OCOR_INGR_ORGAO_SERV > '20250000',
+    IT_CO_ORGAO_ATUAL == 17500
+  ) %>%
+  select(
+    GR_MATRICULA, IT_CO_ORGAO_ATUAL, IT_NO_SERVIDOR, IT_DA_NASCIMENTO,
+    IT_NU_CPF, IT_CO_SEXO, IT_DA_PRIMEIRO_EMPREGO, IT_SG_REGIME_JURIDICO,
+    IT_CO_SITUACAO_SERVIDOR, IT_CO_GRUPO_OCOR_EXCLUSAO, IT_CO_OCOR_EXCLUSAO,
+    IT_DA_OCOR_EXCLUSAO_SERV, IT_CO_GRUPO_OCOR_INGR_ORGAO, IT_CO_OCOR_INGR_ORGAO,
+    IT_DA_OCOR_INGR_ORGAO_SERV, IT_CO_GRUPO_OCOR_INATIVIDADE, IT_CO_OCOR_INATIVIDADE,
+    IT_DA_OCOR_INATIVIDADE_SERV, IT_CO_GRUPO_CARGO_EMPREGO, IT_CO_CARGO_EMPREGO,
+    IT_CO_CLASSE, IT_CO_PADRAO, IT_CO_UORG_EMISSAO, IT_SG_UF_UORG_EMISSAO,
+    IT_IN_ESTABILIDADE_APURADA, IT_CO_ORGAO_REQUISITANTE, IT_CO_ORGAO_ORIGEM,
+    IT_DA_OCUPACAO_CARGO_EMPREGO
+  )
+
+df_ingresso <- df_ingresso_tbl %>% collect()
+```
+
+------------------------------------------------------------------------
+
+### 🧾 Consulta SQL (R)
+
+```{r }
+#| eval: false
+#| echo: true
+query <- "
+SELECT GR_MATRICULA, IT_NO_SERVIDOR, IT_DA_NASCIMENTO, IT_NU_CPF, IT_CO_SEXO,
+       IT_DA_PRIMEIRO_EMPREGO, IT_SG_REGIME_JURIDICO, IT_CO_SITUACAO_SERVIDOR,
+       IT_CO_GRUPO_OCOR_EXCLUSAO, IT_CO_OCOR_EXCLUSAO, IT_DA_OCOR_EXCLUSAO_SERV,
+       IT_CO_GRUPO_OCOR_INGR_ORGAO, IT_CO_OCOR_INGR_ORGAO, IT_DA_OCOR_INGR_ORGAO_SERV,
+       IT_CO_GRUPO_OCOR_INATIVIDADE, IT_CO_OCOR_INATIVIDADE, IT_DA_OCOR_INATIVIDADE_SERV,
+       IT_CO_GRUPO_CARGO_EMPREGO, IT_CO_CARGO_EMPREGO, IT_CO_CLASSE,
+       IT_CO_PADRAO, IT_CO_UORG_EMISSAO, IT_SG_UF_UORG_EMISSAO,
+       IT_IN_ESTABILIDADE_APURADA, IT_CO_ORGAO_REQUISITANTE, IT_CO_ORGAO_ORIGEM,
+       IT_DA_OCUPACAO_CARGO_EMPREGO
+FROM Siape_VBL.SIAPE_SERVIDOR
+WHERE IT_CO_OCOR_INGR_ORGAO IN ('1', '100')
+  AND IT_SG_REGIME_JURIDICO IN ('EST')
+  AND (IT_CO_GRUPO_CARGO_EMPREGO NOT IN ('1') OR IT_CO_GRUPO_CARGO_EMPREGO IS NULL)
+  AND IT_CO_CARGO_EMPREGO NOT IN ('0')
+  AND IT_DA_OCOR_INGR_ORGAO_SERV > '20250000';
+"
+
+dados_r <- dbGetQuery(con, query)
+```
+
+------------------------------------------------------------------------
+
+### 🧩 Análise dos Dados no R
+
+```{r}
+#| eval: true
+#| echo: true
+
+# Separar código do órgão e matrícula
+dados_r <- readr::read_csv2("~/ingressos_2025")
+
+library(stringr)
+
+dados_r_gr_mat <- dados_r %>%
+  mutate(
+    COD_ORGAO = str_sub(GR_MATRICULA, 1, 5),
+    MATRICULA = str_sub(GR_MATRICULA, 6)
+  ) |> 
+  dplyr::filter(COD_ORGAO == "17500")
+```
+
+------------------------------------------------------------------------
+
+### 📊 Visualização dos Dados
+
+> Primeiras linhas da tabela
+
+```{r}
+#| eval: true
+#| echo: true
+
+dados_r_gr_mat %>%
+  select(
+    COD_ORGAO, MATRICULA, IT_NO_SERVIDOR, IT_DA_NASCIMENTO, IT_CO_SEXO,
+    IT_DA_PRIMEIRO_EMPREGO, IT_SG_REGIME_JURIDICO, IT_CO_SITUACAO_SERVIDOR,
+    IT_CO_OCOR_INGR_ORGAO, IT_DA_OCOR_INGR_ORGAO_SERV, IT_CO_CARGO_EMPREGO,
+    IT_CO_CLASSE, IT_CO_PADRAO, IT_CO_UORG_EMISSAO, IT_SG_UF_UORG_EMISSAO,
+    IT_IN_ESTABILIDADE_APURADA, IT_CO_ORGAO_REQUISITANTE, IT_CO_ORGAO_ORIGEM,
+    IT_DA_OCUPACAO_CARGO_EMPREGO
+  ) |> knitr::kable(format = "html", capion = "Tabela 1: Dados de Ingresso de Servidores") 
+```
+
+------------------------------------------------------------------------
+
+### 📆 Transformação de Datas
+
+```{r}
+#| eval: true
+#| echo: true
+dados_r_gr_mat <- dados_r_gr_mat %>%
+  mutate(
+    IT_DA_OCOR_INGR_ORGAO_SERV = as.Date(as.character(IT_DA_OCOR_INGR_ORGAO_SERV), format = "%Y%m%d"),
+    ANO_MES_INGRESSO = format(IT_DA_OCOR_INGR_ORGAO_SERV, "%Y-%m")
+  )
+```
+
+------------------------------------------------------------------------
+
+#### 📈 Contagem por Ano e Mês de Ingresso
+
+```{r}
+#| eval: true
+#| echo: true
+contagem_ingresso <- dados_r_gr_mat %>%
+  group_by(ANO_MES_INGRESSO) %>%
+  summarise(TOTAL_SERVIDORES = n()) %>%
+  arrange(ANO_MES_INGRESSO)
+
+contagem_ingresso |> knitr::kable()
+```
+
+------------------------------------------------------------------------
+
+### 🐍 Conexão com Python
+
+> 🔎 Consulta SQL (Python)
+
+```{python }
+#| eval: false
+#| echo: true
+import pyodbc
+import pandas as pd
+
+conn = pyodbc.connect('DSN=SIAPE;Timeout=10')
+
+query = '''
+SELECT GR_MATRICULA, IT_NO_SERVIDOR, IT_DA_NASCIMENTO, IT_NU_CPF, IT_CO_SEXO,
+       IT_DA_PRIMEIRO_EMPREGO, IT_SG_REGIME_JURIDICO, IT_CO_SITUACAO_SERVIDOR,
+       IT_CO_GRUPO_OCOR_EXCLUSAO, IT_CO_OCOR_EXCLUSAO, IT_DA_OCOR_EXCLUSAO_SERV,
+       IT_CO_GRUPO_OCOR_INGR_ORGAO, IT_CO_OCOR_INGR_ORGAO, IT_DA_OCOR_INGR_ORGAO_SERV,
+       IT_CO_GRUPO_OCOR_INATIVIDADE, IT_CO_OCOR_INATIVIDADE, IT_DA_OCOR_INATIVIDADE_SERV,
+       IT_CO_GRUPO_CARGO_EMPREGO, IT_CO_CARGO_EMPREGO, IT_CO_CLASSE,
+       IT_CO_PADRAO, IT_CO_UORG_EMISSAO, IT_SG_UF_UORG_EMISSAO,
+       IT_IN_ESTABILIDADE_APURADA, IT_CO_ORGAO_REQUISITANTE, IT_CO_ORGAO_ORIGEM,
+       IT_DA_OCUPACAO_CARGO_EMPREGO
+FROM siape_vbl.SIAPE_SERVIDOR
+WHERE IT_CO_OCOR_INGR_ORGAO IN ('1', '100')
+  AND IT_SG_REGIME_JURIDICO IN ('EST')
+  AND (IT_CO_GRUPO_CARGO_EMPREGO NOT IN ('1') OR IT_CO_GRUPO_CARGO_EMPREGO IS NULL)
+  AND IT_CO_CARGO_EMPREGO NOT IN ('0')
+  AND IT_DA_OCOR_INGR_ORGAO_SERV > '20250000';
+'''
+
+df = pd.read_sql(query, conn)
+print(df.head())
+conn.close()
+```
+
+------------------------------------------------------------------------
+
+### ✅ Considerações Finais
+
+Este documento padroniza o processo de extração de dados via **Barramento do SIAPE**, integrando **R** e **Python** em um fluxo único de análise. Essa abordagem favorece a reprodutibilidade, a rastreabilidade e o compartilhamento de conhecimentos entre equipes, promovendo uma cultura de dados mais robusta e colaborativa no ambiente do SIAPE.
+
+> 💡 *Dica:* Aprenda fazendo! 
+
+links para aprender mais sobre R e Python
+
+ [Ciência de dados](https://www.gov.br/governodigital/pt-br/capacitacao/capacita-gov-br/ciencia-de-dados)
+
